@@ -1,0 +1,19 @@
+{
+    "total_rows": 100000,
+    "fraud_count": 2561,
+    "fraud_rate": 2.56,
+    "Random Forest": {
+        "ROC-AUC": 0.9015,
+        "PR-AUC": 0.5157,
+        "Precision": 0.2432,
+        "Recall": 0.6445,
+        "F1-Score": 0.3531
+    },
+    "Gradient Boosting": {
+        "ROC-AUC": 0.8821,
+        "PR-AUC": 0.4921,
+        "Precision": 0.8646,
+        "Recall": 0.3242,
+        "F1-Score": 0.4716
+    }
+}
